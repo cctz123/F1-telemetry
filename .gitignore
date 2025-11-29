@@ -1,0 +1,11 @@
+# Python venv
+.venv/
+__pycache__/
+
+# FastF1 cache
+f1_cache/
+*.ff1pkl
+*.sqlite
+
+# Other junk
+.DS_Store
